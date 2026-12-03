@@ -3283,6 +3283,14 @@ function importData(e){
   reader.readAsText(file);
 }
 // ===== BÚSQUEDA POR FOTO CON IA =====
+// En iOS el selector nativo ya ofrece "Hacer foto / Fototeca / Elegir archivo": no se muestra el panel propio (saldría doble).
+// En Android y PC sí: el panel deja elegir cámara o galería.
+function abrirFotoIA(){
+  const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  if(ios){document.getElementById('ai-photo-gallery').click();return;}
+  openModal('modal-ai-src');
+}
+
 function handleAIPhoto(e){
   const file=e.target.files[0];if(!file)return;
   e.target.value=''; // permitir volver a elegir la misma foto

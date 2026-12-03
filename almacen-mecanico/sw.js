@@ -4,7 +4,7 @@
 // Las librerías externas (versiones fijas, con control de integridad) se guardan para poder abrir la app sin conexión.
 
 const PREFIX = 'almacen-mecanico-';
-const CACHE_NAME = PREFIX + 'v17'; // v17: búsqueda por foto con elegir cámara o galería
+const CACHE_NAME = PREFIX + 'v18'; // v18: iOS usa su selector nativo (cámara/galería) sin panel propio
 const LEGACY_CACHE = 'almacen-mec-v2';
 const NETWORK_TIMEOUT_MS = 4000;
 const CDN_HOSTS = ['cdnjs.cloudflare.com', 'cdn.jsdelivr.net'];
