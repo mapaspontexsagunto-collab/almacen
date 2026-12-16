@@ -1,10 +1,10 @@
-// Service Worker — Almacén Eléctrico
+// Service Worker — Stokka Eléctrico
 // Estrategia: "network-first" con tiempo límite. Intenta cargar siempre la versión más reciente
 // (sin usar la caché HTTP del navegador); si la red tarda más de 4 s o falla, usa la copia guardada.
 // Las librerías externas (versiones fijas, con control de integridad) se guardan para poder abrir la app sin conexión.
 
 const PREFIX = 'almacen-electrico-';
-const CACHE_NAME = PREFIX + 'v19'; // v19: iconos con los colores corporativos (NWL Blue)
+const CACHE_NAME = PREFIX + 'v20'; // v20: la app pasa a llamarse Stokka (v19: iconos NWL Blue)
 const LEGACY_CACHE = 'almacen-v2';
 const NETWORK_TIMEOUT_MS = 4000;
 const CDN_HOSTS = ['cdnjs.cloudflare.com', 'cdn.jsdelivr.net'];

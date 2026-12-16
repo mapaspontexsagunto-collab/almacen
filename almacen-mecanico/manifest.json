@@ -1,7 +1,7 @@
 {
   "id": "almacen-mecanico",
-  "name": "Almacén Mecánico",
-  "short_name": "A. Mecánico",
+  "name": "Stokka Mecánico",
+  "short_name": "Stokka Mecán.",
   "description": "Gestión de inventario del almacén mecánico",
   "start_url": "./index.html?wh=mecanico",
   "scope": "./",
