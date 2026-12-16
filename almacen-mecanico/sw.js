@@ -4,7 +4,7 @@
 // Las librerías externas (versiones fijas, con control de integridad) se guardan para poder abrir la app sin conexión.
 
 const PREFIX = 'almacen-mecanico-';
-const CACHE_NAME = PREFIX + 'v21'; // v21: logo e iconos de Stokka (v20: nombre Stokka; v19: iconos NWL Blue)
+const CACHE_NAME = PREFIX + 'v22'; // v22: logo Stokka en la barra superior, sin Spontex (v21: logo e iconos de Stokka (v20: nombre Stokka; v19: iconos NWL Blue)
 const LEGACY_CACHE = 'almacen-mec-v2';
 const NETWORK_TIMEOUT_MS = 4000;
 const CDN_HOSTS = ['cdnjs.cloudflare.com', 'cdn.jsdelivr.net'];
@@ -14,6 +14,7 @@ const PRECACHE_URLS = [
   '../shared/app.js',
   '../shared/app.css',
   '../shared/logo-stokka.png',
+  '../shared/logo-stokka-h.png',
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
