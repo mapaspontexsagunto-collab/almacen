@@ -531,3 +531,6 @@ input,select,button,textarea{font-family:inherit;font-size:16px;}
 .inv-prov{margin:6px 0 10px;}
 .inv-prov label{font-size:12px;color:var(--text2);display:block;}
 .inv-prov-in{width:100%;box-sizing:border-box;padding:8px 10px;border:1px solid #d8d5cf;border-radius:8px;font:inherit;font-size:16px;background:#fff;color:inherit;margin-top:4px;}
+
+/* Marca Stokka */
+.login-brand,.wh-brand{display:block;margin:0 auto 14px;width:200px;max-width:70%;height:auto;}
