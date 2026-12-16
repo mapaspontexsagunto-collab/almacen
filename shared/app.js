@@ -3947,7 +3947,7 @@ function applyBranding(){
   if(!WH)return;
   document.getElementById('login-logo-icon').textContent=WH.icon;
   document.getElementById('login-title').textContent=WH.name;
-  document.getElementById('topbar-logo').textContent=WH.icon+' '+WH.name;
+  const _twh=document.getElementById('topbar-wh');if(_twh){_twh.textContent=WH.icon;_twh.title=WH.name;_twh.setAttribute('aria-label',WH.name);}
   document.title=WH.name;
 }
 
