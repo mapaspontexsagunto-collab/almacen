@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>Almacenes — Selección</title>
+<title>Stokka</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -12,7 +12,7 @@
   html,body{font-family:'DM Sans',sans-serif;background:#f5f4f0;color:#1a1916;min-height:100vh;font-size:16px;}
   body{display:flex;align-items:center;justify-content:center;padding:24px;}
   .wrap{width:100%;max-width:420px;}
-  .title{font-size:22px;font-weight:700;text-align:center;margin-bottom:6px;}
+  .brand{display:block;width:240px;max-width:80%;height:auto;margin:0 auto 18px;background:#fff;border-radius:16px;padding:14px;}
   .sub{font-size:14px;color:#6b6760;text-align:center;margin-bottom:32px;}
   .opt{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #d8d5cf;border-radius:16px;padding:20px;margin-bottom:14px;text-decoration:none;color:#1a1916;transition:border-color .15s,transform .1s;}
   .opt:active{transform:scale(0.98);}
@@ -24,8 +24,8 @@
 </head>
 <body>
   <div class="wrap">
-    <div class="title">Selecciona tu almacén</div>
-    <div class="sub">Pulsa sobre el almacén con el que quieras trabajar</div>
+    <img class="brand" src="shared/logo-stokka.png" alt="Stokka">
+    <div class="sub">Selecciona tu almacén</div>
     <a class="opt" href="almacen-electrico/index.html">
       <div class="ic">⚡</div>
       <div class="tx"><div class="n">Almacén Eléctrico</div><div class="d">Inventario y gestión eléctrica</div></div>
